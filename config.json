@@ -4,6 +4,6 @@
         "path": "./proxies.txt"
     },
     "browser": {
-        "type": "chrome" // can be any Like Firefox, edge...
+        "type": "firefox" // can be any Like chrome, edge... but firefox is recommended as its less suspicious to murcery
     }
 }
