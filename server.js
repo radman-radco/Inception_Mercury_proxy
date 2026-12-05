@@ -1178,7 +1178,7 @@ app.post("/chat/follow-ups", async (req, res) => {
 
 app.get("/health", (req, res) => res.json({ status: "ok", token_loaded: token !== null }));
 
-
+// This may get your IP blocked, Use at your own risk!
 app.listen(PORT, () => {
   console.log(`Inception proxy → http://localhost:${PORT}`);
   console.log("  POST /chat/completions   OpenAI-compatible chat");
