@@ -1,6 +1,7 @@
 # Mercury AI Proxy
-## ⚠️ Mercury is retiring its API & Chat at December 28, this proxy may no longer work!
-
+## ⚠️ Mercury is retiring its API & Chat at December 28, this proxy may no longer work
+update: API still works!
+ 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 **Free, unlimited API access to [Mercury](https://chat.inceptionlabs.ai) — the same model behind Inception Labs' paid API — by routing requests through their free chat endpoint and exposing it as a fully OpenAI-compatible local server.**
